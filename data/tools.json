@@ -1,7 +1,7 @@
 {
   "keyword": "ai image generator api",
   "title": "AI Image Generator API: 7 Providers Ranked for Developers (2026)",
-  "lastChecked": "2026-11-23",
+  "lastChecked": "2026-11-30",
   "capabilityChecks": [
     {
       "key": "asyncJobWithPolling",
@@ -108,10 +108,10 @@
       },
       "live": {
         "stars": 3,
-        "lastPush": "2026-11-18T12:04:50Z",
+        "lastPush": "2026-11-25T12:12:35Z",
         "latestRelease": "v1.10.0",
         "latestReleaseDate": "2026-11-17",
-        "checkedAt": "2026-11-23"
+        "checkedAt": "2026-11-30"
       }
     },
     {
@@ -181,11 +181,11 @@
         "failedRunsNotCharged": true
       },
       "live": {
-        "stars": 38,
-        "lastPush": "2026-11-23T07:05:26Z",
+        "stars": 39,
+        "lastPush": "2026-11-30T07:09:56Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-23"
+        "checkedAt": "2026-11-30"
       }
     },
     {
